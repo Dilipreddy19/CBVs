@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+{% extends 'base.html' %}
+{% block body_block %}
+<div class="jumbotron">
+    <h1>Company Details</h1>
+    <ul>
+        <li>Company Name:{{company.name}}</li>
+        <li>Company Email:{{company.email}}</li>
+        <li>Company Address:{{company.address}}</li>
+        <li>Company City:{{company.city}}</li>
+    </ul>
+
+</div>
+{% endblock %}
